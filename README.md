@@ -1,123 +1,70 @@
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=punitdave1&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-
 # Punit Dave
-### Finance & Operations | Goldman Sachs Alumni | Power BI · SQL · Python
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/punit-dave/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://punitdave1.github.io/punitdave)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/punit.dave)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:punitdave000@gmail.com)
+### Finance Analytics | Capital Markets | Business Intelligence | Business Transformation
 
-</div>
+MBA Finance & Marketing | Derivatives Analyst | Python · SQL · Power BI · Excel
 
----
+## About Me
 
-## 👋 About Me
+I am a finance and analytics professional with 3+ years of experience across financial services, payments and capital markets, including professional assignments at Franklin Templeton, Goldman Sachs and Genpact.
 
-Finance & Operations professional with experience at **Goldman Sachs** (FCO Listed Derivatives) and **Genpact** (Google Pay / UPI Operations). I work at the intersection of trade lifecycle, data analytics, and process automation — and I'm building **DataEdge BI Solutions**, a BI consulting venture for BFSI clients.
+My interests lie at the intersection of finance, technology and business strategy. I develop independent analytical solutions that demonstrate how businesses can improve decision-making, strengthen controls, manage risk and automate complex workflows.
 
-- 🏦 Ex-Goldman Sachs · FCO Listed Derivatives — trade lifecycle, reconciliation, settlement
-- 📊 Founder @ [DataEdge BI Solutions](https://punitdave1.github.io/punitdave) — Power BI dashboards for BFSI
-- 🎓 MBA in Finance & Marketing
-- 📍 Hyderabad, India
+## Areas of Expertise
 
----
+- Capital Markets & Derivatives
+- Financial Analytics & Business Intelligence
+- Trade Lifecycle & Financial Controls
+- Business Analysis & Process Transformation
+- Data Analytics & Python Automation
+- Financial Modelling & Decision Support
 
-## 🛠 Tech Stack
+## Featured Project
 
-**Data & Analytics**
+### [ReconX — Intelligent Trade Reconciliation Engine](https://github.com/punitdave1/ReconX-Intelligent-Trade-Reconciliation)
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+An independent Python-based reconciliation and exception-management application demonstrating configurable matching rules, data validation, exception reporting and traceable reconciliation workflows.
 
-**Finance & Operations**
+**Technology:** Python, Pandas, SQLite, Streamlit and pytest.
 
-![Trade Lifecycle](https://img.shields.io/badge/Trade%20Lifecycle-1a1a2e?style=flat-square)
-![Reconciliation](https://img.shields.io/badge/Reconciliation-1a1a2e?style=flat-square)
-![Listed Derivatives](https://img.shields.io/badge/Listed%20Derivatives-1a1a2e?style=flat-square)
-![UPI%20%2F%20Payments](https://img.shields.io/badge/UPI%20%2F%20Payments-1a1a2e?style=flat-square)
+The project uses sample data and demonstrates practical applications of automation and financial controls in post-trade environments.
 
-**Tools**
+## Technical Toolkit
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+| Category | Technologies |
+|---|---|
+| Programming | Python, Pandas, NumPy |
+| Databases | SQL, SQLite, Microsoft SQL Server |
+| Business Intelligence | Power BI, DAX, Power Query |
+| Financial Analysis | Excel, Financial Modelling |
+| Development | Git, GitHub, VS Code |
+| Business Analysis | Requirements Analysis, Process Mapping, KPI Design |
 
----
+## Professional Experience
 
-## 📂 Featured Projects
+- Franklin Templeton — Derivatives Analyst, contingent assignment
+- Goldman Sachs — Listed Derivatives Operations, contingent assignment
+- Genpact — Digital Payments Operations
 
-### 🔷 [Trade Reconciliation Dashboard — Power BI](https://punitdave1.github.io/punitdave)
-> Simulates a T+1 reconciliation workflow for listed derivatives. Tracks breaks, aging, and settlement status across asset classes. Built using Power BI with DAX measures and drill-through pages.
+## Current Focus
 
-`Power BI` `DAX` `Trade Ops` `Financial Data`
+Building independent, business-driven technology projects across financial analytics, capital markets, business intelligence, risk management and commercial decision-making.
 
----
+## Career Interests
 
-### 🔷 [BFSI Operations KPI Tracker](https://punitdave1.github.io/punitdave)
-> End-to-end ops performance dashboard for a mock NBFC — covers loan disbursement TAT, delinquency buckets, and team SLA adherence. Designed for C-suite consumption.
+- Finance Analytics
+- Financial Services Business Analysis
+- Capital Markets Technology
+- Business Intelligence
+- Business Transformation
+- FinTech Analytics
 
-`Power BI` `Excel` `BFSI` `Operations Analytics`
+Open to permanent opportunities in India and international opportunities offering employer-sponsored work authorization.
 
----
+## Connect
 
-### 🔷 [SQL: Financial Data Analysis Drills](https://github.com/punitdave1)
-> A curated set of SQL queries and case problems modeled on real finance ops scenarios — trade matching, position reconciliation, P&L attribution, and payment flows.
-
-`SQL` `PostgreSQL` `Finance Ops` `Window Functions`
+[LinkedIn](https://www.linkedin.com/in/punit-dave/) · [GitHub](https://github.com/punitdave1)
 
 ---
 
-### 🔷 [Python: Market Data Cleaner](https://github.com/punitdave1)
-> Script to clean, normalize, and validate raw market data feeds (CSV/JSON). Handles missing values, duplicate trades, and timestamp standardization. Built with Pandas + logging.
-
-`Python` `Pandas` `Data Engineering` `Finance`
-
----
-
-### 🔷 [DataEdge BI Solutions — Client Portfolio](https://punitdave1.github.io/punitdave)
-> Business portfolio site for my BI consulting venture. Showcases service offerings, case studies, and client engagement model targeting BFSI firms.
-
-`Power BI` `Consulting` `BFSI` `DataEdge`
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-stats-alpha.vercel.app/api?username=punitdave1&cc=000&tc=fff&ic=fff&bc=000" />
-
-<img src="https://streak-stats.demolab.com?user=punitdave1&theme=github-dark&hide_border=true" />
-
-</div>
----
-
-## 🎓 Certifications & Learning
-
-| Credential | Issuer | Status |
-|---|---|---|
-| Microsoft Power BI Data Analyst (PL-300) | Microsoft | In Progress |
-| Business Analysis Fundamentals | Microsoft | In Progress |
-| Goldman Sachs FCO Operations | On-the-job | ✅ Completed |
-| Bank of America IB Virtual Experience | Forage | ✅ Completed |
-| PwC Consulting Virtual Experience | Forage | ✅ Completed |
-
----
-
-## 💬 Let's Connect
-
-I'm open to **Operations Analyst**, **Trade Support**, **Business Analyst (Ops track)**, and **BI Consulting** opportunities.
-
-📧 Reach out via [LinkedIn](https://linkedin.com/in/punitdave) or check out [my portfolio](https://punitdave1.github.io/punitdave).
-
----
-
-<div align="center">
-<sub>Built with curiosity. Refined at Goldman Sachs.</sub>
-</div>
+All portfolio projects are independent demonstrations using public or synthetic data and do not represent proprietary employer systems.
